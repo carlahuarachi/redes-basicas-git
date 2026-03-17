@@ -1,0 +1,2 @@
+esto es un ejemplo de sincronizar este repositorio local con github
+
